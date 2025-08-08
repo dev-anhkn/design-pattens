@@ -1,0 +1,1 @@
+package behavioral_pattern.strategy_pattern.spring_boot;import behavioral_pattern.strategy_pattern.delivery.EShippingType;import behavioral_pattern.strategy_pattern.delivery.Order;public interface ShippingStrategy {    EShippingType getType();    int calculateFee(Order order);}

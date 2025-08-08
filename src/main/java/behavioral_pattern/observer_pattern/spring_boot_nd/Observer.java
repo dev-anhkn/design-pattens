@@ -1,0 +1,1 @@
+package behavioral_pattern.observer_pattern.spring_boot_nd;import behavioral_pattern.observer_pattern.spring_boot.Order;public interface Observer {    void update(Order order);}
